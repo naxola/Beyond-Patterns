@@ -102,3 +102,6 @@ El nodo B aislado es una referencia imprescindible: ya se vio que con solo 7 pun
 - **Criterio 1 (el del estudio original):** ≥ 90 % de válidos con N=10 y N=12 en cada nivel convexo, en ≥ 4 de 5 semillas.
 - **Criterio 2 (equivalencia):** diferencia media federado − centralizado no peor que −2 puntos en cada nivel convexo con N=10 y N=12.
 - N=16 y mayores se informan sin criterio. No se elige ronda ni semilla: se evalúa el modelo de la última ronda.
+
+### Resultados del aprendizaje federado
+Ver `INFORME.md`. Criterio 1 cumplido en 5/5 semillas (condición principal) y criterio 2 cumplido (peor nivel: −0,53 puntos, `estrecho` con N=12). Fuera de los criterios, el federado cae por debajo del centralizado con N ≥ 20. No se cambió nada del diseño tras ver resultados.
