@@ -42,7 +42,7 @@ for ep in range(a.epochs):
         n = torch.as_tensor(ns[i]); T = int(n.max())
         lr = a.lr * min(1, step / 200) * 0.5 * (1 + math.cos(math.pi * step / total))
         for g in opt.param_groups: g["lr"] = lr
-        lg, _ = model(torch.as_tensor(pts[i]), n, torch.as_tensor(tours[i][:, :T]))
+        lg = model.teacher_logits(torch.as_tensor(pts[i]), n, torch.as_tensor(tours[i][:, :T]))
         loss = tour_loss(lg, torch.as_tensor(tours[i][:, :T]), n)
         opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step()
         tot += loss.item(); step += 1

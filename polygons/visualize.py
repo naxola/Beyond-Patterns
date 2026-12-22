@@ -335,6 +335,69 @@ def failures(model_path, cols=6):
     fig.savefig(f"{OUT}/fallos.png", dpi=200); plt.close(fig)
 
 
+FED = [("central", C1, "Centralizado (modelo actual)"), ("fed_e1", C2, "Federado, promedia cada época"),
+       ("fed_e5", "#1baf7a", "Federado, promedia cada 5 épocas"), ("nodo7", "#eda100", "Nodo B solo (7 puntos)"),
+       ("nodo4", "#e87ba4", "Nodo A solo (4 puntos)")]
+
+
+def _clean(ax):
+    ax.tick_params(colors=INK2, labelsize=9, length=0); ax.grid(axis="y", color=GRID, lw=0.8); ax.set_axisbelow(True)
+    for sp in ax.spines.values(): sp.set_visible(False)
+
+
+def federated(path="polygons/results/eval_federado.json"):
+    """Válidos frente a N: centralizado, federado y nodos aislados. Derecha: ampliación."""
+    import json
+    ev = json.load(open(path))
+    sizes = sorted(int(n) for n in next(iter(ev["central"].values())))
+    xs = np.arange(len(sizes))
+    fig, axes = plt.subplots(1, 2, figsize=(14, 6))
+    fig.subplots_adjust(left=0.055, right=0.985, top=0.70, bottom=0.11, wspace=0.12)
+    for ax, lo in zip(axes, (0, 80)):
+        for n in (4, 7):
+            ax.axvspan(sizes.index(n) - 0.36, sizes.index(n) + 0.36, color="#e9e8e4", zorder=0)
+        for key, col, _ in FED[::-1]:
+            M = np.array([[r[str(n)]["valid"] for n in sizes] for r in ev[key].values()]) * 100
+            ax.fill_between(xs, M.min(0), M.max(0), color=col, alpha=0.13, lw=0)
+            ax.plot(xs, M.mean(0), color=col, lw=2, marker="o", ms=5, mec=SURFACE, mew=1.2, zorder=3)
+        pad = (100 - lo) * 0.03
+        ax.set_ylim(lo - pad, 100 + pad); ax.set_xticks(xs); ax.set_xticklabels(sizes); _clean(ax)
+        ax.set_xlabel("Número de puntos de entrada", fontsize=9.5, color=INK2)
+        ax.set_title("Escala completa" if lo == 0 else f"Ampliación: del {lo} al 100 %", fontsize=10.5, loc="left")
+    axes[0].set_ylabel("Polígonos válidos (%)", fontsize=9.5, color=INK2)
+    fig.text(0.012, 0.955, "Federado frente a centralizado: ¿cuántos puntos pueden unir?", fontsize=15, fontweight="bold")
+    fig.text(0.012, 0.915, "Franjas grises: tamaños de entrenamiento. Línea = media, banda = rango entre semillas. "
+             "Con 20 puntos o más no hay problemas del nivel estrecho.", fontsize=9.5, color=INK2)
+    h = [Line2D([], [], color=c, lw=2, marker="o", ms=5, label=f"{l} · {len(ev[k])} semillas") for k, c, l in FED]
+    fig.legend(handles=h, loc="upper left", bbox_to_anchor=(0.005, 0.89), ncol=3, frameon=False, fontsize=9.5, labelcolor=INK2)
+    fig.savefig(f"{OUT}/federado_vs_centralizado.png", dpi=200); plt.close(fig)
+
+
+def rounds(n=10):
+    """Por ronda, con N puntos nunca vistos: cada nodo antes de promediar y el modelo global después."""
+    import glob, json
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5.2), sharey=True)
+    fig.subplots_adjust(left=0.06, right=0.985, top=0.70, bottom=0.12, wspace=0.06)
+    for ax, (tag, title) in zip(axes, (("fed_e1", "Promedio cada época (30 rondas)"), ("fed_e5", "Promedio cada 5 épocas (6 rondas)"))):
+        logs = [json.load(open(f))["rondas"] for f in sorted(glob.glob(f"{OUT}/{tag}_s*.json"))]
+        x = [r["ronda"] for r in logs[0]]
+        for get, col in ((lambda r: r["nodos"]["4"]["validos"], "#e87ba4"), (lambda r: r["nodos"]["7"]["validos"], "#eda100"),
+                         (lambda r: r["global"], C2)):
+            M = np.array([[get(r)[str(n)] for r in l] for l in logs]) * 100
+            ax.fill_between(x, M.min(0), M.max(0), color=col, alpha=0.13, lw=0)
+            ax.plot(x, M.mean(0), color=col, lw=2, marker="o", ms=4.5, mec=SURFACE, mew=1, zorder=3)
+        ax.set_ylim(-3, 103); _clean(ax); ax.set_xlabel("Ronda", fontsize=9.5, color=INK2)
+        ax.set_xticks(x if len(x) < 10 else [1, 5, 10, 15, 20, 25, 30])
+        ax.set_title(f"{title} · {len(logs)} semillas", fontsize=10.5, loc="left")
+    axes[0].set_ylabel(f"Polígonos válidos con {n} puntos (%)", fontsize=9.5, color=INK2)
+    fig.text(0.012, 0.95, f"Qué pasa en cada ronda, probado con {n} puntos (tamaño nunca visto)", fontsize=15, fontweight="bold")
+    fig.text(0.012, 0.905, "300 problemas por punto. Línea = media, banda = rango entre semillas.", fontsize=9.5, color=INK2)
+    h = [Line2D([], [], color=c, lw=2, marker="o", ms=5, label=l) for c, l in
+         ((C2, "Modelo global, tras promediar"), ("#eda100", "Nodo B (7 puntos), antes de promediar"), ("#e87ba4", "Nodo A (4 puntos), antes de promediar"))]
+    fig.legend(handles=h, loc="upper left", bbox_to_anchor=(0.005, 0.88), ncol=3, frameon=False, fontsize=9.5, labelcolor=INK2)
+    fig.savefig(f"{OUT}/federado_rondas.png", dpi=200); plt.close(fig)
+
+
 if __name__ == "__main__":
     import os
     os.makedirs(OUT, exist_ok=True)
@@ -345,6 +408,8 @@ if __name__ == "__main__":
         comparison()
     elif what == "free":
         free_results(*(sys.argv[2:3] or []) , **({"out": sys.argv[3]} if len(sys.argv) > 3 else {}))
+    elif what == "federated":
+        federated(); rounds()
     elif what == "variants":
         variants()
     elif what == "curves":

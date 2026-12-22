@@ -79,3 +79,29 @@ Se evalúa con los problemas ya generados de `test_n5` y `test_n6` (semillas dis
 
 ### Resultados del modelo B
 Ver `INFORME.md`. Hipótesis previa cumplida: con N ≥ 8 emite 7 vértices y para (0–0,1 % correcto en 3 semillas). Condición de variedad (1 semilla): 95 % con N=8, 73 % con N=9, 36 % con N=10, 0,6 % con N=12 y 0 % con N=16; la longitud emitida se satura en 9–10 vértices. Ninguna de las dos lecturas preregistradas se cumple del todo. Criterio comparable al del puntero (≥ 90 % con N=10 y 12): **no se cumple** en ninguna variante.
+
+## Aprendizaje federado (fijado antes de entrenar ningún modelo federado)
+**Pregunta:** si los problemas de 4 puntos están en un nodo y los de 7 en otro, y los nodos solo comparten pesos, ¿aprende el modelo de puntero lo mismo que entrenado con los datos juntos?
+
+- **Nodos:** A con `dataset1_n4` (20.000), B con `dataset2_n7` (20.000). Es un reparto extremo: ningún nodo ve nunca el tamaño del otro.
+- **Algoritmo:** FedAvg. En cada ronda cada nodo parte del modelo global, entrena con sus datos con un AdamW nuevo y el servidor promedia los pesos según el número de ejemplos (50/50). Los nodos se simulan en una sola máquina.
+- **Mismo presupuesto que el centralizado:** 30 épocas por nodo y lote de 128 por nodo (256 entre los dos), es decir, las mismas pasadas por los datos y los mismos 4.680 pasos secuenciales. Misma tasa de aprendizaje, calentamiento y coseno.
+
+| Condición | Semillas |
+|---|---|
+| Centralizado (el modelo actual, reentrenado: sus pesos no están en el repositorio) | 5 |
+| Federado, 1 época local por ronda (30 rondas) — **condición principal** | 5 |
+| Federado, 5 épocas locales por ronda (6 rondas) | 3 |
+| Nodo A aislado (solo 4) | 3 |
+| Nodo B aislado (solo 7) | 3 |
+
+El nodo B aislado es una referencia imprescindible: ya se vio que con solo 7 puntos el modelo generaliza, así que igualar al centralizado no basta para decir que la federación aporta algo.
+
+- **Prueba:** los mismos 1.500 primeros problemas por tamaño (N = 4 a 16) y tamaños extra N = 20, 24 y 32 (sin `estrecho`, exploratorios).
+- **Medidas:** % de polígonos válidos, por N y nivel, y % válidos que además giran en sentido antihorario.
+- **Criterio 1 (el del estudio original):** ≥ 90 % de válidos con N=10 y N=12 en cada nivel convexo, en ≥ 4 de 5 semillas.
+- **Criterio 2 (equivalencia):** diferencia media federado − centralizado no peor que −2 puntos en cada nivel convexo con N=10 y N=12.
+- N=16 y mayores se informan sin criterio. No se elige ronda ni semilla: se evalúa el modelo de la última ronda.
+
+### Resultados del aprendizaje federado
+Ver `INFORME.md`. Criterio 1 cumplido en 5/5 semillas (condición principal) y criterio 2 cumplido (peor nivel: −0,53 puntos, `estrecho` con N=12). Fuera de los criterios, el federado cae por debajo del centralizado con N ≥ 20. No se cambió nada del diseño tras ver resultados.

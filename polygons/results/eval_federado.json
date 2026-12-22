@@ -1,0 +1,1779 @@
+{
+ "central": {
+  "2": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "12": {
+    "valid": 0.9973333333333333,
+    "antihorario": 0.9973333333333333,
+    "regular": 1.0,
+    "irregular": 0.9973333333333333,
+    "noconvexo": 0.9946666666666667,
+    "estrecho": 0.9973333333333333
+   },
+   "16": {
+    "valid": 0.9626666666666667,
+    "antihorario": 0.9626666666666667,
+    "regular": 0.9653333333333334,
+    "irregular": 0.9706666666666667,
+    "noconvexo": 0.9813333333333333,
+    "estrecho": 0.9333333333333333
+   },
+   "20": {
+    "valid": 0.9206666666666666,
+    "antihorario": 0.9206666666666666,
+    "regular": 0.912,
+    "irregular": 0.916,
+    "noconvexo": 0.934
+   },
+   "24": {
+    "valid": 0.8666666666666667,
+    "antihorario": 0.8666666666666667,
+    "regular": 0.872,
+    "irregular": 0.862,
+    "noconvexo": 0.866
+   },
+   "32": {
+    "valid": 0.6893333333333334,
+    "antihorario": 0.6893333333333334,
+    "regular": 0.756,
+    "irregular": 0.654,
+    "noconvexo": 0.658
+   }
+  },
+  "3": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "12": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "16": {
+    "valid": 0.9573333333333334,
+    "antihorario": 0.9573333333333334,
+    "regular": 0.9653333333333334,
+    "irregular": 0.96,
+    "noconvexo": 0.984,
+    "estrecho": 0.92
+   },
+   "20": {
+    "valid": 0.8953333333333333,
+    "antihorario": 0.8953333333333333,
+    "regular": 0.898,
+    "irregular": 0.882,
+    "noconvexo": 0.906
+   },
+   "24": {
+    "valid": 0.7933333333333333,
+    "antihorario": 0.7933333333333333,
+    "regular": 0.784,
+    "irregular": 0.784,
+    "noconvexo": 0.812
+   },
+   "32": {
+    "valid": 0.5686666666666667,
+    "antihorario": 0.5686666666666667,
+    "regular": 0.65,
+    "irregular": 0.49,
+    "noconvexo": 0.566
+   }
+  },
+  "0": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 0.9986666666666667,
+    "antihorario": 0.9986666666666667,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9946666666666667
+   },
+   "10": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "16": {
+    "valid": 0.9893333333333333,
+    "antihorario": 0.9893333333333333,
+    "regular": 1.0,
+    "irregular": 0.9946666666666667,
+    "noconvexo": 0.9866666666666667,
+    "estrecho": 0.976
+   },
+   "20": {
+    "valid": 0.99,
+    "antihorario": 0.99,
+    "regular": 1.0,
+    "irregular": 0.994,
+    "noconvexo": 0.976
+   },
+   "24": {
+    "valid": 0.9533333333333334,
+    "antihorario": 0.9533333333333334,
+    "regular": 0.986,
+    "irregular": 0.97,
+    "noconvexo": 0.904
+   },
+   "32": {
+    "valid": 0.8393333333333334,
+    "antihorario": 0.8393333333333334,
+    "regular": 0.904,
+    "irregular": 0.812,
+    "noconvexo": 0.802
+   }
+  },
+  "1": {
+   "4": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 0.998
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9966666666666667,
+    "antihorario": 0.9966666666666667,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9946666666666667,
+    "estrecho": 0.992
+   },
+   "16": {
+    "valid": 0.996,
+    "antihorario": 0.996,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9893333333333333,
+    "estrecho": 0.9946666666666667
+   },
+   "20": {
+    "valid": 0.986,
+    "antihorario": 0.986,
+    "regular": 1.0,
+    "irregular": 0.998,
+    "noconvexo": 0.96
+   },
+   "24": {
+    "valid": 0.9566666666666667,
+    "antihorario": 0.9566666666666667,
+    "regular": 0.998,
+    "irregular": 0.97,
+    "noconvexo": 0.902
+   },
+   "32": {
+    "valid": 0.8766666666666667,
+    "antihorario": 0.8766666666666667,
+    "regular": 0.968,
+    "irregular": 0.922,
+    "noconvexo": 0.74
+   }
+  },
+  "4": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "12": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "16": {
+    "valid": 0.9846666666666667,
+    "antihorario": 0.9846666666666667,
+    "regular": 1.0,
+    "irregular": 0.9973333333333333,
+    "noconvexo": 0.9813333333333333,
+    "estrecho": 0.96
+   },
+   "20": {
+    "valid": 0.96,
+    "antihorario": 0.96,
+    "regular": 0.978,
+    "irregular": 0.97,
+    "noconvexo": 0.932
+   },
+   "24": {
+    "valid": 0.8973333333333333,
+    "antihorario": 0.8973333333333333,
+    "regular": 0.918,
+    "irregular": 0.904,
+    "noconvexo": 0.87
+   },
+   "32": {
+    "valid": 0.768,
+    "antihorario": 0.768,
+    "regular": 0.816,
+    "irregular": 0.77,
+    "noconvexo": 0.718
+   }
+  }
+ },
+ "fed_e1": {
+  "2": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 0.9973333333333333,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "12": {
+    "valid": 0.994,
+    "antihorario": 0.994,
+    "regular": 0.9893333333333333,
+    "irregular": 0.9973333333333333,
+    "noconvexo": 0.992,
+    "estrecho": 0.9973333333333333
+   },
+   "16": {
+    "valid": 0.9646666666666667,
+    "antihorario": 0.9646666666666667,
+    "regular": 0.9786666666666667,
+    "irregular": 0.9626666666666667,
+    "noconvexo": 0.96,
+    "estrecho": 0.9573333333333334
+   },
+   "20": {
+    "valid": 0.856,
+    "antihorario": 0.856,
+    "regular": 0.842,
+    "irregular": 0.814,
+    "noconvexo": 0.912
+   },
+   "24": {
+    "valid": 0.706,
+    "antihorario": 0.706,
+    "regular": 0.642,
+    "irregular": 0.672,
+    "noconvexo": 0.804
+   },
+   "32": {
+    "valid": 0.39866666666666667,
+    "antihorario": 0.39866666666666667,
+    "regular": 0.44,
+    "irregular": 0.186,
+    "noconvexo": 0.57
+   }
+  },
+  "0": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "12": {
+    "valid": 0.998,
+    "antihorario": 0.998,
+    "regular": 1.0,
+    "irregular": 0.9973333333333333,
+    "noconvexo": 1.0,
+    "estrecho": 0.9946666666666667
+   },
+   "16": {
+    "valid": 0.9793333333333333,
+    "antihorario": 0.9793333333333333,
+    "regular": 0.992,
+    "irregular": 0.9733333333333334,
+    "noconvexo": 0.976,
+    "estrecho": 0.976
+   },
+   "20": {
+    "valid": 0.908,
+    "antihorario": 0.908,
+    "regular": 0.894,
+    "irregular": 0.91,
+    "noconvexo": 0.92
+   },
+   "24": {
+    "valid": 0.772,
+    "antihorario": 0.772,
+    "regular": 0.712,
+    "irregular": 0.752,
+    "noconvexo": 0.852
+   },
+   "32": {
+    "valid": 0.488,
+    "antihorario": 0.488,
+    "regular": 0.51,
+    "irregular": 0.322,
+    "noconvexo": 0.632
+   }
+  },
+  "1": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9973333333333333,
+    "antihorario": 0.9973333333333333,
+    "regular": 1.0,
+    "irregular": 0.9973333333333333,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 0.9946666666666667
+   },
+   "16": {
+    "valid": 0.9606666666666667,
+    "antihorario": 0.9606666666666667,
+    "regular": 0.976,
+    "irregular": 0.9573333333333334,
+    "noconvexo": 0.9786666666666667,
+    "estrecho": 0.9306666666666666
+   },
+   "20": {
+    "valid": 0.9126666666666666,
+    "antihorario": 0.9126666666666666,
+    "regular": 0.92,
+    "irregular": 0.904,
+    "noconvexo": 0.914
+   },
+   "24": {
+    "valid": 0.8046666666666666,
+    "antihorario": 0.8046666666666666,
+    "regular": 0.77,
+    "irregular": 0.808,
+    "noconvexo": 0.836
+   },
+   "32": {
+    "valid": 0.5793333333333334,
+    "antihorario": 0.5793333333333334,
+    "regular": 0.59,
+    "irregular": 0.476,
+    "noconvexo": 0.672
+   }
+  },
+  "3": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 0.9973333333333333,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9866666666666667,
+    "antihorario": 0.9866666666666667,
+    "regular": 0.9946666666666667,
+    "irregular": 0.9866666666666667,
+    "noconvexo": 0.9893333333333333,
+    "estrecho": 0.976
+   },
+   "16": {
+    "valid": 0.95,
+    "antihorario": 0.95,
+    "regular": 0.968,
+    "irregular": 0.9573333333333334,
+    "noconvexo": 0.9493333333333334,
+    "estrecho": 0.9253333333333333
+   },
+   "20": {
+    "valid": 0.9273333333333333,
+    "antihorario": 0.9273333333333333,
+    "regular": 0.932,
+    "irregular": 0.924,
+    "noconvexo": 0.926
+   },
+   "24": {
+    "valid": 0.8526666666666667,
+    "antihorario": 0.8526666666666667,
+    "regular": 0.836,
+    "irregular": 0.872,
+    "noconvexo": 0.85
+   },
+   "32": {
+    "valid": 0.6433333333333333,
+    "antihorario": 0.6433333333333333,
+    "regular": 0.716,
+    "irregular": 0.572,
+    "noconvexo": 0.642
+   }
+  },
+  "4": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9973333333333333,
+    "antihorario": 0.9973333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9946666666666667,
+    "estrecho": 0.9946666666666667
+   },
+   "16": {
+    "valid": 0.9526666666666667,
+    "antihorario": 0.9526666666666667,
+    "regular": 0.968,
+    "irregular": 0.9466666666666667,
+    "noconvexo": 0.9733333333333334,
+    "estrecho": 0.9226666666666666
+   },
+   "20": {
+    "valid": 0.8833333333333333,
+    "antihorario": 0.8833333333333333,
+    "regular": 0.87,
+    "irregular": 0.858,
+    "noconvexo": 0.922
+   },
+   "24": {
+    "valid": 0.7606666666666667,
+    "antihorario": 0.7606666666666667,
+    "regular": 0.732,
+    "irregular": 0.736,
+    "noconvexo": 0.814
+   },
+   "32": {
+    "valid": 0.5473333333333333,
+    "antihorario": 0.5473333333333333,
+    "regular": 0.584,
+    "irregular": 0.402,
+    "noconvexo": 0.656
+   }
+  }
+ },
+ "fed_e5": {
+  "0": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "9": {
+    "valid": 0.994,
+    "antihorario": 0.994,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9946666666666667,
+    "estrecho": 0.9813333333333333
+   },
+   "10": {
+    "valid": 0.996,
+    "antihorario": 0.996,
+    "regular": 1.0,
+    "irregular": 0.992,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 0.9946666666666667
+   },
+   "12": {
+    "valid": 0.9806666666666667,
+    "antihorario": 0.9806666666666667,
+    "regular": 0.9946666666666667,
+    "irregular": 0.992,
+    "noconvexo": 0.9733333333333334,
+    "estrecho": 0.9626666666666667
+   },
+   "16": {
+    "valid": 0.866,
+    "antihorario": 0.866,
+    "regular": 0.8933333333333333,
+    "irregular": 0.832,
+    "noconvexo": 0.928,
+    "estrecho": 0.8106666666666666
+   },
+   "20": {
+    "valid": 0.57,
+    "antihorario": 0.57,
+    "regular": 0.476,
+    "irregular": 0.44,
+    "noconvexo": 0.794
+   },
+   "24": {
+    "valid": 0.29533333333333334,
+    "antihorario": 0.29533333333333334,
+    "regular": 0.13,
+    "irregular": 0.108,
+    "noconvexo": 0.648
+   },
+   "32": {
+    "valid": 0.15866666666666668,
+    "antihorario": 0.15866666666666668,
+    "regular": 0.032,
+    "irregular": 0.006,
+    "noconvexo": 0.438
+   }
+  },
+  "1": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "10": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9913333333333333,
+    "antihorario": 0.9913333333333333,
+    "regular": 1.0,
+    "irregular": 0.992,
+    "noconvexo": 0.992,
+    "estrecho": 0.9813333333333333
+   },
+   "16": {
+    "valid": 0.9586666666666667,
+    "antihorario": 0.9586666666666667,
+    "regular": 0.9866666666666667,
+    "irregular": 0.9653333333333334,
+    "noconvexo": 0.9653333333333334,
+    "estrecho": 0.9173333333333333
+   },
+   "20": {
+    "valid": 0.8753333333333333,
+    "antihorario": 0.8753333333333333,
+    "regular": 0.874,
+    "irregular": 0.882,
+    "noconvexo": 0.87
+   },
+   "24": {
+    "valid": 0.754,
+    "antihorario": 0.754,
+    "regular": 0.716,
+    "irregular": 0.742,
+    "noconvexo": 0.804
+   },
+   "32": {
+    "valid": 0.444,
+    "antihorario": 0.444,
+    "regular": 0.354,
+    "irregular": 0.304,
+    "noconvexo": 0.674
+   }
+  },
+  "2": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "9": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.992,
+    "antihorario": 0.992,
+    "regular": 1.0,
+    "irregular": 0.992,
+    "noconvexo": 0.9866666666666667,
+    "estrecho": 0.9893333333333333
+   },
+   "16": {
+    "valid": 0.9586666666666667,
+    "antihorario": 0.9586666666666667,
+    "regular": 0.984,
+    "irregular": 0.976,
+    "noconvexo": 0.9253333333333333,
+    "estrecho": 0.9493333333333334
+   },
+   "20": {
+    "valid": 0.8833333333333333,
+    "antihorario": 0.8833333333333333,
+    "regular": 0.902,
+    "irregular": 0.906,
+    "noconvexo": 0.842
+   },
+   "24": {
+    "valid": 0.712,
+    "antihorario": 0.712,
+    "regular": 0.702,
+    "irregular": 0.732,
+    "noconvexo": 0.702
+   },
+   "32": {
+    "valid": 0.3893333333333333,
+    "antihorario": 0.3893333333333333,
+    "regular": 0.42,
+    "irregular": 0.286,
+    "noconvexo": 0.462
+   }
+  }
+ },
+ "nodo7": {
+  "0": {
+   "4": {
+    "valid": 0.998,
+    "antihorario": 0.998,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 0.994
+   },
+   "5": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "12": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "16": {
+    "valid": 0.9933333333333333,
+    "antihorario": 0.9933333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9893333333333333,
+    "estrecho": 0.984
+   },
+   "20": {
+    "valid": 0.9906666666666667,
+    "antihorario": 0.9906666666666667,
+    "regular": 0.998,
+    "irregular": 0.996,
+    "noconvexo": 0.978
+   },
+   "24": {
+    "valid": 0.942,
+    "antihorario": 0.942,
+    "regular": 0.956,
+    "irregular": 0.972,
+    "noconvexo": 0.898
+   },
+   "32": {
+    "valid": 0.8226666666666667,
+    "antihorario": 0.8226666666666667,
+    "regular": 0.836,
+    "irregular": 0.818,
+    "noconvexo": 0.814
+   }
+  },
+  "1": {
+   "4": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 0.998
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 0.9986666666666667,
+    "antihorario": 0.9986666666666667,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 0.9973333333333333
+   },
+   "16": {
+    "valid": 0.9953333333333333,
+    "antihorario": 0.9953333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9893333333333333,
+    "estrecho": 0.992
+   },
+   "20": {
+    "valid": 0.972,
+    "antihorario": 0.972,
+    "regular": 0.984,
+    "irregular": 0.978,
+    "noconvexo": 0.954
+   },
+   "24": {
+    "valid": 0.8873333333333333,
+    "antihorario": 0.8873333333333333,
+    "regular": 0.888,
+    "irregular": 0.876,
+    "noconvexo": 0.898
+   },
+   "32": {
+    "valid": 0.6953333333333334,
+    "antihorario": 0.6953333333333334,
+    "regular": 0.75,
+    "irregular": 0.608,
+    "noconvexo": 0.728
+   }
+  },
+  "2": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "7": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 0.998
+   },
+   "8": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "9": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "10": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "12": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "16": {
+    "valid": 0.9946666666666667,
+    "antihorario": 0.9946666666666667,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.984,
+    "estrecho": 0.9946666666666667
+   },
+   "20": {
+    "valid": 0.984,
+    "antihorario": 0.984,
+    "regular": 0.99,
+    "irregular": 1.0,
+    "noconvexo": 0.962
+   },
+   "24": {
+    "valid": 0.9513333333333334,
+    "antihorario": 0.9513333333333334,
+    "regular": 0.968,
+    "irregular": 0.982,
+    "noconvexo": 0.904
+   },
+   "32": {
+    "valid": 0.838,
+    "antihorario": 0.838,
+    "regular": 0.888,
+    "irregular": 0.834,
+    "noconvexo": 0.792
+   }
+  }
+ },
+ "nodo4": {
+  "0": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 0.998,
+    "antihorario": 0.998,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 0.9973333333333333,
+    "estrecho": 0.9946666666666667
+   },
+   "6": {
+    "valid": 0.9886666666666667,
+    "antihorario": 0.9886666666666667,
+    "regular": 1.0,
+    "irregular": 0.9893333333333333,
+    "noconvexo": 0.9813333333333333,
+    "estrecho": 0.984
+   },
+   "7": {
+    "valid": 0.9573333333333334,
+    "antihorario": 0.9573333333333334,
+    "regular": 0.984,
+    "irregular": 0.948,
+    "estrecho": 0.94
+   },
+   "8": {
+    "valid": 0.84,
+    "antihorario": 0.84,
+    "regular": 0.872,
+    "irregular": 0.856,
+    "noconvexo": 0.8293333333333334,
+    "estrecho": 0.8026666666666666
+   },
+   "9": {
+    "valid": 0.6926666666666667,
+    "antihorario": 0.6926666666666667,
+    "regular": 0.6613333333333333,
+    "irregular": 0.696,
+    "noconvexo": 0.752,
+    "estrecho": 0.6613333333333333
+   },
+   "10": {
+    "valid": 0.47533333333333333,
+    "antihorario": 0.47533333333333333,
+    "regular": 0.37333333333333335,
+    "irregular": 0.42133333333333334,
+    "noconvexo": 0.6506666666666666,
+    "estrecho": 0.456
+   },
+   "12": {
+    "valid": 0.22,
+    "antihorario": 0.22,
+    "regular": 0.09866666666666667,
+    "irregular": 0.12533333333333332,
+    "noconvexo": 0.48533333333333334,
+    "estrecho": 0.17066666666666666
+   },
+   "16": {
+    "valid": 0.09,
+    "antihorario": 0.09,
+    "regular": 0.005333333333333333,
+    "irregular": 0.005333333333333333,
+    "noconvexo": 0.344,
+    "estrecho": 0.005333333333333333
+   },
+   "20": {
+    "valid": 0.07133333333333333,
+    "antihorario": 0.07133333333333333,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.214
+   },
+   "24": {
+    "valid": 0.028,
+    "antihorario": 0.028,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.084
+   },
+   "32": {
+    "valid": 0.006,
+    "antihorario": 0.006,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.018
+   }
+  },
+  "1": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 1.0
+   },
+   "6": {
+    "valid": 0.9853333333333333,
+    "antihorario": 0.9853333333333333,
+    "regular": 1.0,
+    "irregular": 0.984,
+    "noconvexo": 0.992,
+    "estrecho": 0.9653333333333334
+   },
+   "7": {
+    "valid": 0.9586666666666667,
+    "antihorario": 0.9586666666666667,
+    "regular": 0.996,
+    "irregular": 0.976,
+    "estrecho": 0.904
+   },
+   "8": {
+    "valid": 0.8986666666666666,
+    "antihorario": 0.8986666666666666,
+    "regular": 0.96,
+    "irregular": 0.936,
+    "noconvexo": 0.896,
+    "estrecho": 0.8026666666666666
+   },
+   "9": {
+    "valid": 0.81,
+    "antihorario": 0.81,
+    "regular": 0.8986666666666666,
+    "irregular": 0.84,
+    "noconvexo": 0.8453333333333334,
+    "estrecho": 0.656
+   },
+   "10": {
+    "valid": 0.6866666666666666,
+    "antihorario": 0.6866666666666666,
+    "regular": 0.7733333333333333,
+    "irregular": 0.7173333333333334,
+    "noconvexo": 0.7706666666666667,
+    "estrecho": 0.48533333333333334
+   },
+   "12": {
+    "valid": 0.42533333333333334,
+    "antihorario": 0.42533333333333334,
+    "regular": 0.45066666666666666,
+    "irregular": 0.35733333333333334,
+    "noconvexo": 0.6373333333333333,
+    "estrecho": 0.256
+   },
+   "16": {
+    "valid": 0.13266666666666665,
+    "antihorario": 0.13266666666666665,
+    "regular": 0.037333333333333336,
+    "irregular": 0.029333333333333333,
+    "noconvexo": 0.43466666666666665,
+    "estrecho": 0.029333333333333333
+   },
+   "20": {
+    "valid": 0.09266666666666666,
+    "antihorario": 0.09266666666666666,
+    "regular": 0.004,
+    "irregular": 0.0,
+    "noconvexo": 0.274
+   },
+   "24": {
+    "valid": 0.056666666666666664,
+    "antihorario": 0.056666666666666664,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.17
+   },
+   "32": {
+    "valid": 0.017333333333333333,
+    "antihorario": 0.017333333333333333,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.052
+   }
+  },
+  "2": {
+   "4": {
+    "valid": 1.0,
+    "antihorario": 1.0,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "estrecho": 1.0
+   },
+   "5": {
+    "valid": 0.9993333333333333,
+    "antihorario": 0.9993333333333333,
+    "regular": 1.0,
+    "irregular": 1.0,
+    "noconvexo": 1.0,
+    "estrecho": 0.9973333333333333
+   },
+   "6": {
+    "valid": 0.9886666666666667,
+    "antihorario": 0.9886666666666667,
+    "regular": 1.0,
+    "irregular": 0.992,
+    "noconvexo": 0.9946666666666667,
+    "estrecho": 0.968
+   },
+   "7": {
+    "valid": 0.9553333333333334,
+    "antihorario": 0.9553333333333334,
+    "regular": 0.998,
+    "irregular": 0.976,
+    "estrecho": 0.892
+   },
+   "8": {
+    "valid": 0.886,
+    "antihorario": 0.886,
+    "regular": 0.9733333333333334,
+    "irregular": 0.8773333333333333,
+    "noconvexo": 0.9013333333333333,
+    "estrecho": 0.792
+   },
+   "9": {
+    "valid": 0.7626666666666667,
+    "antihorario": 0.7626666666666667,
+    "regular": 0.8853333333333333,
+    "irregular": 0.7813333333333333,
+    "noconvexo": 0.7733333333333333,
+    "estrecho": 0.6106666666666667
+   },
+   "10": {
+    "valid": 0.608,
+    "antihorario": 0.608,
+    "regular": 0.68,
+    "irregular": 0.6106666666666667,
+    "noconvexo": 0.712,
+    "estrecho": 0.42933333333333334
+   },
+   "12": {
+    "valid": 0.31333333333333335,
+    "antihorario": 0.31333333333333335,
+    "regular": 0.304,
+    "irregular": 0.25333333333333335,
+    "noconvexo": 0.5573333333333333,
+    "estrecho": 0.13866666666666666
+   },
+   "16": {
+    "valid": 0.09133333333333334,
+    "antihorario": 0.09133333333333334,
+    "regular": 0.010666666666666666,
+    "irregular": 0.013333333333333334,
+    "noconvexo": 0.328,
+    "estrecho": 0.013333333333333334
+   },
+   "20": {
+    "valid": 0.04133333333333333,
+    "antihorario": 0.04133333333333333,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.124
+   },
+   "24": {
+    "valid": 0.015333333333333332,
+    "antihorario": 0.015333333333333332,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.046
+   },
+   "32": {
+    "valid": 0.0033333333333333335,
+    "antihorario": 0.0033333333333333335,
+    "regular": 0.0,
+    "irregular": 0.0,
+    "noconvexo": 0.01
+   }
+  }
+ }
+}

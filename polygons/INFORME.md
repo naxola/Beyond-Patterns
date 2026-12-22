@@ -80,7 +80,53 @@ La variedad ayuda: pasa de 0 % a 95 % con 8 puntos, que ya no se vieron. Pero **
 - **Limitación de este resultado:** la posición del vértice en la salida se codifica con una función sinusoidal; es posible que el modelo use esa posición para decidir cuándo parar. No se probó otra codificación ni otros tamaños de modelo.
 - La variante de 4, 5, 6 y 7 tiene una sola semilla.
 
+## Aprendizaje federado: los de 4 puntos en un nodo y los de 7 en otro
+
+Diseño, condiciones y criterios fijados en `PREREGISTRO.md` antes de entrenar. Modelo de puntero, FedAvg con dos nodos simulados en una máquina: solo se comparten pesos. Mismas pasadas por los datos y mismos pasos que el centralizado.
+
+### Resultado
+**El modelo federado aprende la misma regla e iguala al centralizado hasta 12 puntos. A partir de ahí generaliza peor, y la diferencia crece con el número de puntos.** Los dos criterios preregistrados se cumplen: ≥ 90 % con N=10 y 12 en las 5 semillas, y una diferencia con el centralizado de −0,5 puntos en el peor nivel convexo (margen: −2).
+
+Polígonos válidos, media entre semillas (mín–máx):
+
+| N | Centralizado | Federado, cada época | Federado, cada 5 épocas | Nodo B solo (7) | Nodo A solo (4) |
+|---|---|---|---|---|---|
+| 4 a 9 | 100 % | 100 % | 99,8–100 % | 99,9–100 % | 100 % → 75,5 % |
+| 10 | 100 % | 99,9 % | 99,8 % | 100 % | 59,0 % (48–69) |
+| 12 | 99,8 % | 99,5 % (98,7–99,8) | 98,8 % (98,1–99,2) | 100 % | 32,0 % (22–43) |
+| 16 | 97,8 % (95,7–99,6) | 96,1 % (95,0–97,9) | 92,8 % (86,6–95,9) | 99,4 % (99,3–99,5) | 10,5 % (9–13) |
+| 20 | 95,0 % (89,5–99,0) | 89,7 % (85,6–92,7) | 77,6 % (57,0–88,3) | 98,2 % (97,2–99,1) | 6,8 % (4–9) |
+| 24 | 89,3 % (79,3–95,7) | 77,9 % (70,6–85,3) | 58,7 % (29,5–75,4) | 92,7 % (88,7–95,1) | 3,3 % (2–6) |
+| 32 | 74,8 % (56,9–87,7) | 53,1 % (39,9–64,3) | 33,1 % (15,9–44,4) | 78,5 % (69,5–83,8) | 0,9 % (0–2) |
+
+Semillas: 5, 5, 3, 3 y 3. Con N ≥ 20 no hay nivel `estrecho`, así que esas filas no son comparables en dificultad con las anteriores. Todos los polígonos válidos de todos los modelos giran en sentido antihorario. Figura: `results/federado_vs_centralizado.png`.
+
+Diferencia federado (cada época) − centralizado, test de permutación exacto entre semillas: −1,7 puntos con N=16 (p = 0,10), −5,3 con N=20 (p = 0,06), −11,4 con N=24 (p = 0,02), −21,7 con N=32 (p = 0,02). Son análisis exploratorios sin corregir por comparaciones múltiples.
+
+### Quién gana al federar
+- **El nodo A gana mucho:** solo se queda en el 59 % con 10 puntos; con el modelo federado llega al 99,9 % sin haber visto nunca un problema de 7.
+- **El nodo B no gana nada:** entrenado solo iguala al federado hasta 12 puntos y lo supera con 16 o más (−3,3 puntos con N=16, −25,4 con N=32; p = 0,02). Tampoco los datos juntos mejoran claramente al nodo B: las diferencias con el centralizado no son significativas. La información útil está en los problemas de 7 puntos; los de 4 no aportan.
+
+### Por qué pierde con muchos puntos (interpretación)
+En las primeras rondas, una época local con problemas de 4 puntos borra parte de lo aprendido: entre las rondas 3 y 11 el modelo global acierta de media el 92–98 % con 10 puntos y el nodo A cae al 39–63 % antes de promediar. El promedio lo recupera casi todo, y hacia la ronda 23 los nodos coinciden. Que promediar con menos frecuencia (cada 5 épocas) empeore el resultado es coherente con que la causa sea esa deriva, pero no se ha comprobado directamente. Figura: `results/federado_rondas.png`.
+
+### Límites
+- Reparto extremo (un tamaño por nodo) y solo dos nodos, simulados. No se probó un reparto mezclado ni algoritmos contra la deriva (FedProx, SCAFFOLD).
+- "Federado" aquí significa que los datos no se mueven. No se añadió privacidad diferencial ni agregación segura.
+- El centralizado es un reentrenamiento, porque los pesos originales no están en el repositorio. Reproduce los resultados publicados (con N=16, 95,7–99,6 % frente a 95,3–99,6 %).
+
+### Reproducir
+```
+python3 -m polygons.make_data
+python3 -m polygons.train --seed 0 --out polygons/results/model_s0.pt                              # centralizado
+python3 -m polygons.train_federated --seed 0 --out polygons/results/fed_e1_s0.pt                   # federado
+python3 -m polygons.train_federated --local-epochs 5 --seed 0 --out polygons/results/fed_e5_s0.pt
+python3 -m polygons.train_federated --clients 7 --seed 0 --out polygons/results/nodo7_s0.pt        # nodo aislado
+python3 -m polygons.run_eval_federated && python3 -m polygons.visualize federated
+```
+
 ## Siguientes pasos posibles
 1. Variar la codificación de posición de salida del modelo B (¿depende de ella la parada?).
 2. Formas donde el orden angular no es válido (espirales, formas en U).
 3. Generalizar a más puntos aún (32, 64) y a otras densidades.
+4. Federado con corrección de deriva (FedProx) o con más peso para el nodo de 7 puntos.

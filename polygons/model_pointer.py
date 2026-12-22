@@ -67,6 +67,26 @@ class PointerModel(nn.Module):
             visited = visited.clone(); visited[ar, nxt] = True
         return torch.stack(out, 1), torch.stack(picks, 1)
 
+    def teacher_logits(self, pts, n, tours):
+        """Los mismos logits que `forward(pts, n, tours)`, con todos los pasos a la vez (más rápido)."""
+        B, M, _ = pts.shape
+        T = tours.shape[1]
+        h, valid = self.encode(pts, n)
+        graph = (h * valid[..., None]).sum(1) / n[:, None].float()
+        picked = h.gather(1, tours[..., None].expand(-1, -1, self.d))             # (B, T, d)
+        start = self.start.expand(B, 1, -1)
+        last = torch.cat([start, picked[:, :-1]], 1)
+        first = torch.cat([start, picked[:, :1].expand(-1, T - 1, -1)], 1)
+        c = self.ctx(torch.cat([graph[:, None].expand(-1, T, -1), first, last], -1))
+        onehot = F.one_hot(tours, M).cumsum(1) > 0                                # visitados tras cada paso
+        visited = torch.cat([torch.zeros_like(onehot[:, :1]), onehot[:, :-1]], 1)
+        blocked = visited | ~valid[:, None]
+        blocked = blocked & ~blocked.all(2, keepdim=True)
+        mask = blocked.repeat_interleave(self.glimpse.num_heads, 0)
+        g, _ = self.glimpse(c, h, h, attn_mask=mask, need_weights=False)
+        s = 10 * torch.tanh(self.q(g) @ self.k(h).transpose(1, 2) / math.sqrt(self.d))
+        return s.masked_fill(blocked, float("-inf"))
+
     @torch.no_grad()
     def predict(self, pts, n=None):
         n = n if n is not None else torch.full((pts.shape[0],), pts.shape[1], dtype=torch.long)
